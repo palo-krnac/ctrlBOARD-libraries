@@ -1,0 +1,78 @@
+name: Packs
+
+# Builds the library packs from the manufacturers' KiCad libraries with the
+# converter of ctrlBOARD, puts their files into a release of this repository
+# and writes them into index.json, the list the program reads
+# (File > Library Packs).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: packs
+  cancel-in-progress: false
+
+jobs:
+  wurth:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: palo-krnac/ctrlBOARD
+          path: ctrlboard
+
+      # Würth's STEP models take about 9 GB.
+      - name: Make room
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - name: Open CASCADE
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libocct-data-exchange-dev libocct-ocaf-dev libocct-modeling-algorithms-dev \
+            libocct-modeling-data-dev libocct-foundation-dev libocct-visualization-dev libtbb-dev \
+            libfontconfig1-dev libfreetype-dev
+
+      - name: Build the converter
+        working-directory: ctrlboard
+        run: |
+          cmake --preset dev -DCTRLBOARD_WITH_OCCT=ON
+          cmake --build --preset dev --target ctrlboard-cli
+
+      - name: Get the Würth Elektronik KiCad library
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/WurthElektronik/KiCad-Library wurth
+          git -C wurth sparse-checkout set footprints symbols 3dmodels
+          du -sh wurth
+
+      - name: Convert
+        run: |
+          mkdir -p pack/Wurth_Elektronik
+          ctrlboard/tools/import_vendor_libraries.sh ctrlboard/build/dev/cli/ctrlboard-cli wurth wurth pack/Wurth_Elektronik
+          ls -la pack/Wurth_Elektronik
+          # Nothing worth offering when the models did not come along.
+          test "$(ls pack/Wurth_Elektronik/*.ctrlmodels | wc -l)" -ge 10
+
+      - name: Release and list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(date -u +%Y.%m.%d)
+          tag="wurth-$version"
+          gh release delete "$tag" --yes --cleanup-tag || true
+          gh release create "$tag" pack/Wurth_Elektronik/* --title "Würth Elektronik $version" \
+            --notes "Library pack for ctrlBOARD, converted from https://github.com/WurthElektronik/KiCad-Library. Not the original files of the manufacturer; see License_Terms_WE_KiCad_library.pdf. Install it in ctrlBOARD with File > Library Packs."
+          tools/make_index.py index.json Wurth_Elektronik "Würth Elektronik" "$version" \
+            "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)" \
+            "Capacitors, inductors, connectors, LEDs, transformers and more of Würth Elektronik with 3D models" \
+            "https://github.com/${{ github.repository }}/releases/download/$tag" pack/Wurth_Elektronik
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "Würth Elektronik $version"
+          git push
