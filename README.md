@@ -19,7 +19,7 @@ Ručne: stiahni súbory balíka z [Releases](../../releases) a ulož ich do podp
 
 | Balík | Obsah | Licencia | Zdroj |
 | --- | --- | --- | --- |
-| Würth Elektronik | kondenzátory, cievky, konektory, LED, transformátory… s 3D modelmi | licenčné podmienky Würth Elektronik eiSos, súbor `License_Terms_WE_KiCad_library.pdf` v balíku | https://github.com/WurthElektronik/KiCad-Library |
+| Würth Elektronik (šesť balíkov podľa druhu: konektory; cievky a transformátory; kondenzátory a ďalšie pasívne súčiastky; LED a optoelektronika; spínače, tienenie a montážne diely; napájacie moduly, rádio a snímače) | súčiastky s 3D modelmi | licenčné podmienky Würth Elektronik eiSos, súbor `License_Terms_WE_KiCad_library.pdf` v každom balíku | https://github.com/WurthElektronik/KiCad-Library |
 
 Knižnice **nie sú pôvodné súbory výrobcov**: sú prevedené z ich knižníc pre KiCad do formátu ctrlBOARD. Pôvodné modely ostávajú vlastníctvom výrobcov a platia pre ne ich licenčné podmienky. Údaje overuj podľa datasheetu. Knižnice sú poskytované bez záruky.
 
@@ -43,4 +43,4 @@ Knižnice **nie sú pôvodné súbory výrobcov**: sú prevedené z ich knižní
 }
 ```
 
-`id` je názov podpriečinka balíka. Zápis do zoznamu robí `tools/make_index.py`.
+`id` je názov podpriečinka balíka. Zápis do zoznamu robí `tools/make_index.py`; balíky Würth delí podľa druhu `tools/wurth_packs.py`.

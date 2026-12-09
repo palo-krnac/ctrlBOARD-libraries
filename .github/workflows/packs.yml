@@ -67,9 +67,7 @@ jobs:
           gh release delete "$tag" --yes --cleanup-tag || true
           gh release create "$tag" pack/Wurth_Elektronik/* --title "Würth Elektronik $version" \
             --notes "Library pack for ctrlBOARD, converted from https://github.com/WurthElektronik/KiCad-Library. Not the original files of the manufacturer; see License_Terms_WE_KiCad_library.pdf. Install it in ctrlBOARD with File > Library Packs."
-          tools/make_index.py index.json Wurth_Elektronik "Würth Elektronik" "$version" \
-            "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)" \
-            "Capacitors, inductors, connectors, LEDs, transformers and more of Würth Elektronik with 3D models" \
+          tools/wurth_packs.py index.json "$version" \
             "https://github.com/${{ github.repository }}/releases/download/$tag" pack/Wurth_Elektronik
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -2,9 +2,9 @@
  "format": 1,
  "packs": [
   {
-   "id": "Wurth_Elektronik",
-   "title": "Würth Elektronik",
-   "description": "Capacitors, inductors, connectors, LEDs, transformers and more of Würth Elektronik with 3D models",
+   "id": "Wurth_Passives",
+   "title": "Würth Elektronik - capacitors and other passives",
+   "description": "Capacitors, resistors, varistors and crystals with 3D models",
    "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
    "version": "2026.12.09",
    "files": [
@@ -13,42 +13,6 @@
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
-    },
-    {
-     "name": "Wurth_Antenna.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrllib",
-     "size": 46666,
-     "sha256": "ad88e21ace23519b2457a4199f9f180ab0d4848b0f63d11da6d067b879d3a04f"
-    },
-    {
-     "name": "Wurth_Antenna.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrlmodels",
-     "size": 49156,
-     "sha256": "2819a09bcca68c9c5168bfa5ffe61f0c09ed2f3b3ff3f88e68d7268b8a623005"
-    },
-    {
-     "name": "Wurth_Assembly.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrllib",
-     "size": 2467651,
-     "sha256": "865ebda438c1c130128a615e0f85a9efc8ac5168d4713b59f7e4679a7882de65"
-    },
-    {
-     "name": "Wurth_Assembly.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrlmodels",
-     "size": 1251774,
-     "sha256": "6e7d27324039b19acddd72035462979738b39943ca81bcad52d901e222bc5257"
-    },
-    {
-     "name": "Wurth_Balun.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Balun.ctrllib",
-     "size": 36410,
-     "sha256": "e4213b40fe295075359a8a66bdeed67cf53dda7a4ffac2c508fabdafcf136c8c"
-    },
-    {
-     "name": "Wurth_Balun.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Balun.ctrlmodels",
-     "size": 5228,
-     "sha256": "6f7c4ef24347eadf37aea0e81a2c6c4ddb7903ace9c137a8ef2f06ac381ceccd"
     },
     {
      "name": "Wurth_Capacitor.ctrllib",
@@ -63,18 +27,6 @@
      "sha256": "24e6f7e9061665dc4da9eba1136f53e6bcceeaf2881e3afc59a1d4599bfc3a86"
     },
     {
-     "name": "Wurth_Connector.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Connector.ctrllib",
-     "size": 27464228,
-     "sha256": "d348937ea514bf64a6985037bf9d7fc1a5b62ca3178dd009d297403a4cd5b9e3"
-    },
-    {
-     "name": "Wurth_Connector.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Connector.ctrlmodels",
-     "size": 358336844,
-     "sha256": "d6efbba870c62bf6b5d3bf7cc67bef0cb6449a845e38fcebedfa06ca31d0b870"
-    },
-    {
      "name": "Wurth_Crystal.ctrllib",
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Crystal.ctrllib",
      "size": 992673,
@@ -87,28 +39,94 @@
      "sha256": "3b46ec82a0b77998ade3de1ade64901169c14b9a73281852ac5d0ac51f6486fd"
     },
     {
-     "name": "Wurth_Diode.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Diode.ctrllib",
-     "size": 753740,
-     "sha256": "35c9a45c5bcb7b6168ea4f5a903ce19dcf08cf70c3bfd8d692f644535ff028cc"
+     "name": "Wurth_Resistor.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrllib",
+     "size": 755738,
+     "sha256": "99256fd9f04a141f0856d728689a503d68ea293b0271e2bfb8ef47dc90ee1400"
     },
     {
-     "name": "Wurth_Diode.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Diode.ctrlmodels",
-     "size": 247814,
-     "sha256": "d260b711a65779ae7e148223d1c6992fbd6540503d87a3750adcc4d88f20c811"
+     "name": "Wurth_Resistor.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrlmodels",
+     "size": 218970,
+     "sha256": "02281895f179c3efd81461be28ac82087883aaab99cc9befdda602fd8ae42018"
     },
     {
-     "name": "Wurth_Display7segment.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrllib",
-     "size": 347642,
-     "sha256": "6bac0c69ef155c4e431ed986ef1014fb0b0a017ddccb2ef45ad02db3ed958c2c"
+     "name": "Wurth_Varistor.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrllib",
+     "size": 259270,
+     "sha256": "b7c539352a8af31f88a89a41e258fa5cb690d80f48cbc4aafa30a86852e0b67a"
     },
     {
-     "name": "Wurth_Display7segment.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrlmodels",
-     "size": 452364,
-     "sha256": "9fd20be116456117260b7f6c288ee6e2911f8b377f627781a330239685c9746f"
+     "name": "Wurth_Varistor.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrlmodels",
+     "size": 3800104,
+     "sha256": "a597c7ff4bca3b533a6bb9c8276278e7698718d2b6e76b5b6827b793cd7d5b31"
+    }
+   ]
+  },
+  {
+   "id": "Wurth_Connectors",
+   "title": "Würth Elektronik - connectors",
+   "description": "Connectors and REDCUBE power terminals with 3D models",
+   "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
+   "version": "2026.12.09",
+   "files": [
+    {
+     "name": "License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "size": 72932,
+     "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
+    },
+    {
+     "name": "Wurth_Connector.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Connector.ctrllib",
+     "size": 27464228,
+     "sha256": "d348937ea514bf64a6985037bf9d7fc1a5b62ca3178dd009d297403a4cd5b9e3"
+    },
+    {
+     "name": "Wurth_Connector.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Connector.ctrlmodels",
+     "size": 358336844,
+     "sha256": "d6efbba870c62bf6b5d3bf7cc67bef0cb6449a845e38fcebedfa06ca31d0b870"
+    },
+    {
+     "name": "Wurth_Redcube.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrllib",
+     "size": 994526,
+     "sha256": "3cbace647b95a944634852839beddd91a7df6aea8d9ae2efa9411f58986bf7c2"
+    },
+    {
+     "name": "Wurth_Redcube.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrlmodels",
+     "size": 1651087,
+     "sha256": "23478fd147c6ca8a47cf463cc33c7f4194f4a46016ca1761a3774cfc2a2279d5"
+    }
+   ]
+  },
+  {
+   "id": "Wurth_Magnetics",
+   "title": "Würth Elektronik - inductors and transformers",
+   "description": "Inductors, transformers, ferrites, baluns and filters with 3D models",
+   "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
+   "version": "2026.12.09",
+   "files": [
+    {
+     "name": "License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "size": 72932,
+     "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
+    },
+    {
+     "name": "Wurth_Balun.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Balun.ctrllib",
+     "size": 36410,
+     "sha256": "e4213b40fe295075359a8a66bdeed67cf53dda7a4ffac2c508fabdafcf136c8c"
+    },
+    {
+     "name": "Wurth_Balun.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Balun.ctrlmodels",
+     "size": 5228,
+     "sha256": "6f7c4ef24347eadf37aea0e81a2c6c4ddb7903ace9c137a8ef2f06ac381ceccd"
     },
     {
      "name": "Wurth_Ferrite.ctrllib",
@@ -135,18 +153,6 @@
      "sha256": "64218e791bc1f13551d083b9eb2e5eabab22ad3bec4c5d28db9b0a55187982f2"
     },
     {
-     "name": "Wurth_Icled.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Icled.ctrllib",
-     "size": 23776,
-     "sha256": "cea3313f04eb12fe4bde669011d8ce0ce26106c001cb7aee9ae09b248f4a2232"
-    },
-    {
-     "name": "Wurth_Icled.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Icled.ctrlmodels",
-     "size": 1016420,
-     "sha256": "4e2575fdbb4d8b6262117160a17ed3a0680ed988bf92f8023477ee7623453309"
-    },
-    {
      "name": "Wurth_Inductor.ctrllib",
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Inductor.ctrllib",
      "size": 9406296,
@@ -157,6 +163,57 @@
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Inductor.ctrlmodels",
      "size": 271775030,
      "sha256": "175a4425a40d891772125e81ebdb16d3806880fa6be0247ab40c5a814d6b06e3"
+    },
+    {
+     "name": "Wurth_Transformer.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrllib",
+     "size": 4960018,
+     "sha256": "d8047e261963b08f35808df82c01e1615870c856779db1462c081961be0502f0"
+    },
+    {
+     "name": "Wurth_Transformer.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrlmodels",
+     "size": 45906272,
+     "sha256": "de09e5a97e46e0dcd9a08c22b3a155ff911bcb6b36df4f82bcfaa82ec823821b"
+    }
+   ]
+  },
+  {
+   "id": "Wurth_Optoelectronics",
+   "title": "Würth Elektronik - LEDs and optoelectronics",
+   "description": "LEDs, IC LEDs, infrared, ultraviolet, lasers, displays, optocouplers and optical sensors with 3D models",
+   "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
+   "version": "2026.12.09",
+   "files": [
+    {
+     "name": "License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "size": 72932,
+     "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
+    },
+    {
+     "name": "Wurth_Display7segment.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrllib",
+     "size": 347642,
+     "sha256": "6bac0c69ef155c4e431ed986ef1014fb0b0a017ddccb2ef45ad02db3ed958c2c"
+    },
+    {
+     "name": "Wurth_Display7segment.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrlmodels",
+     "size": 452364,
+     "sha256": "9fd20be116456117260b7f6c288ee6e2911f8b377f627781a330239685c9746f"
+    },
+    {
+     "name": "Wurth_Icled.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Icled.ctrllib",
+     "size": 23776,
+     "sha256": "cea3313f04eb12fe4bde669011d8ce0ce26106c001cb7aee9ae09b248f4a2232"
+    },
+    {
+     "name": "Wurth_Icled.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Icled.ctrlmodels",
+     "size": 1016420,
+     "sha256": "4e2575fdbb4d8b6262117160a17ed3a0680ed988bf92f8023477ee7623453309"
     },
     {
      "name": "Wurth_Infrared.ctrllib",
@@ -195,18 +252,6 @@
      "sha256": "c2a6736fc6aa2f44c7b08e0bb7858702c05a9398a7772e3d443cc617fd99e190"
     },
     {
-     "name": "Wurth_Magic.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Magic.ctrllib",
-     "size": 426772,
-     "sha256": "214cc0e5da08c64e5e0330fa8b906a497b983186379f1568677515c2cb0659c6"
-    },
-    {
-     "name": "Wurth_Magic.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Magic.ctrlmodels",
-     "size": 4700084,
-     "sha256": "c91ef780f6fd791f7cab51965bfa2ce7cd99df4c05cc33a83923160c31ac7a59"
-    },
-    {
      "name": "Wurth_Opticalsensor.ctrllib",
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Opticalsensor.ctrllib",
      "size": 15065,
@@ -231,6 +276,69 @@
      "sha256": "3c6f7e6a23ffc1ce317c50d0483efa270fcd1acc0970603a2cf12e901079f1fc"
     },
     {
+     "name": "Wurth_Ultraviolet.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrllib",
+     "size": 37710,
+     "sha256": "c6606feef81f32f9ae54e8d8b0f7b1de64cd8585e51ef3510a0e8f0881e943b5"
+    },
+    {
+     "name": "Wurth_Ultraviolet.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrlmodels",
+     "size": 171416,
+     "sha256": "47b7994ef93e1cb324c33cacefe82b0175801544d8fa6512bc338e674fb363f6"
+    }
+   ]
+  },
+  {
+   "id": "Wurth_Modules",
+   "title": "Würth Elektronik - power modules, radio and sensors",
+   "description": "MagI³C power modules, radio modules, antennas, sensors and diodes with 3D models",
+   "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
+   "version": "2026.12.09",
+   "files": [
+    {
+     "name": "License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "size": 72932,
+     "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
+    },
+    {
+     "name": "Wurth_Antenna.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrllib",
+     "size": 46666,
+     "sha256": "ad88e21ace23519b2457a4199f9f180ab0d4848b0f63d11da6d067b879d3a04f"
+    },
+    {
+     "name": "Wurth_Antenna.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrlmodels",
+     "size": 49156,
+     "sha256": "2819a09bcca68c9c5168bfa5ffe61f0c09ed2f3b3ff3f88e68d7268b8a623005"
+    },
+    {
+     "name": "Wurth_Diode.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Diode.ctrllib",
+     "size": 753740,
+     "sha256": "35c9a45c5bcb7b6168ea4f5a903ce19dcf08cf70c3bfd8d692f644535ff028cc"
+    },
+    {
+     "name": "Wurth_Diode.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Diode.ctrlmodels",
+     "size": 247814,
+     "sha256": "d260b711a65779ae7e148223d1c6992fbd6540503d87a3750adcc4d88f20c811"
+    },
+    {
+     "name": "Wurth_Magic.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Magic.ctrllib",
+     "size": 426772,
+     "sha256": "214cc0e5da08c64e5e0330fa8b906a497b983186379f1568677515c2cb0659c6"
+    },
+    {
+     "name": "Wurth_Magic.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Magic.ctrlmodels",
+     "size": 4700084,
+     "sha256": "c91ef780f6fd791f7cab51965bfa2ce7cd99df4c05cc33a83923160c31ac7a59"
+    },
+    {
      "name": "Wurth_Radio.ctrllib",
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Radio.ctrllib",
      "size": 41742,
@@ -243,30 +351,6 @@
      "sha256": "faacac876a38efbb4ab97767362fd0d67889c140d3ea7eb77a722dfeb56e7850"
     },
     {
-     "name": "Wurth_Redcube.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrllib",
-     "size": 994526,
-     "sha256": "3cbace647b95a944634852839beddd91a7df6aea8d9ae2efa9411f58986bf7c2"
-    },
-    {
-     "name": "Wurth_Redcube.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrlmodels",
-     "size": 1651087,
-     "sha256": "23478fd147c6ca8a47cf463cc33c7f4194f4a46016ca1761a3774cfc2a2279d5"
-    },
-    {
-     "name": "Wurth_Resistor.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrllib",
-     "size": 755738,
-     "sha256": "99256fd9f04a141f0856d728689a503d68ea293b0271e2bfb8ef47dc90ee1400"
-    },
-    {
-     "name": "Wurth_Resistor.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrlmodels",
-     "size": 218970,
-     "sha256": "02281895f179c3efd81461be28ac82087883aaab99cc9befdda602fd8ae42018"
-    },
-    {
      "name": "Wurth_Sensor.ctrllib",
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Sensor.ctrllib",
      "size": 65437,
@@ -277,6 +361,33 @@
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Sensor.ctrlmodels",
      "size": 2424385,
      "sha256": "d8ae3ecb8b25c486fc9b534c16b51c0df95ab275291b92e73b0addabb8eaaeee"
+    }
+   ]
+  },
+  {
+   "id": "Wurth_Electromechanical",
+   "title": "Würth Elektronik - switches, shielding and assembly",
+   "description": "Switches, shielding cabinets and assembly parts (spacers, standoffs) with 3D models",
+   "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
+   "version": "2026.12.09",
+   "files": [
+    {
+     "name": "License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "size": 72932,
+     "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
+    },
+    {
+     "name": "Wurth_Assembly.ctrllib",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrllib",
+     "size": 2467651,
+     "sha256": "865ebda438c1c130128a615e0f85a9efc8ac5168d4713b59f7e4679a7882de65"
+    },
+    {
+     "name": "Wurth_Assembly.ctrlmodels",
+     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrlmodels",
+     "size": 1251774,
+     "sha256": "6e7d27324039b19acddd72035462979738b39943ca81bcad52d901e222bc5257"
     },
     {
      "name": "Wurth_Shielding.ctrllib",
@@ -301,42 +412,6 @@
      "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Switch.ctrlmodels",
      "size": 17318739,
      "sha256": "b855e5969c794f620adbf95bec196a8ae21f66c43548647d4aac553982b4f0d5"
-    },
-    {
-     "name": "Wurth_Transformer.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrllib",
-     "size": 4960018,
-     "sha256": "d8047e261963b08f35808df82c01e1615870c856779db1462c081961be0502f0"
-    },
-    {
-     "name": "Wurth_Transformer.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrlmodels",
-     "size": 45906272,
-     "sha256": "de09e5a97e46e0dcd9a08c22b3a155ff911bcb6b36df4f82bcfaa82ec823821b"
-    },
-    {
-     "name": "Wurth_Ultraviolet.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrllib",
-     "size": 37710,
-     "sha256": "c6606feef81f32f9ae54e8d8b0f7b1de64cd8585e51ef3510a0e8f0881e943b5"
-    },
-    {
-     "name": "Wurth_Ultraviolet.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrlmodels",
-     "size": 171416,
-     "sha256": "47b7994ef93e1cb324c33cacefe82b0175801544d8fa6512bc338e674fb363f6"
-    },
-    {
-     "name": "Wurth_Varistor.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrllib",
-     "size": 259270,
-     "sha256": "b7c539352a8af31f88a89a41e258fa5cb690d80f48cbc4aafa30a86852e0b67a"
-    },
-    {
-     "name": "Wurth_Varistor.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrlmodels",
-     "size": 3800104,
-     "sha256": "a597c7ff4bca3b533a6bb9c8276278e7698718d2b6e76b5b6827b793cd7d5b31"
     }
    ]
   }
