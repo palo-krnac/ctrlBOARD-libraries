@@ -2,6 +2,285 @@
  "format": 1,
  "packs": [
   {
+   "id": "fabrika",
+   "title": "fabrika - parts of Pavol Krnáč",
+   "description": "Connectors, ESP modules, passives, power parts, enclosures and more, with 3D models",
+   "license": "CC BY 4.0 (LICENSE.txt)",
+   "version": "2026.12.10",
+   "files": [
+    {
+     "name": "LICENSE.txt",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/LICENSE.txt",
+     "size": 557,
+     "sha256": "a410f9668a39b29eb57ef008b17749f37f2561299d49f9059e8121117e4da70e"
+    },
+    {
+     "name": "fab_ANT.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ANT.ctrllib",
+     "size": 2781,
+     "sha256": "52d23272d6873f65b0f4e9f92c4a02ba12803f70d4835a1b9f9fb0550533a7d6"
+    },
+    {
+     "name": "fab_ANT.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ANT.ctrlmodels",
+     "size": 9904,
+     "sha256": "014313578cecc7267eca0dd405c2df5775a211c2bec0e9383cf89e81e5488097"
+    },
+    {
+     "name": "fab_C.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_C.ctrllib",
+     "size": 49499,
+     "sha256": "c0ba6e9fae651990da570a0863c7d66d5131b5b49d8c2a3e2ae0e281a8f0cf26"
+    },
+    {
+     "name": "fab_C.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_C.ctrlmodels",
+     "size": 37152,
+     "sha256": "139295b35b993633b2c738f96de0661824252153ce34515b8c3dff178a6aa424"
+    },
+    {
+     "name": "fab_CON.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_CON.ctrllib",
+     "size": 1079210,
+     "sha256": "2a555e44f7b68206c4bf1a09ec575f86a0864d0beaacfc3a02bb229c9fb38cda"
+    },
+    {
+     "name": "fab_CON.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_CON.ctrlmodels",
+     "size": 7474555,
+     "sha256": "1ddf70078c02150819f1a2f76a85d26812cb90494d82ac8acce86f02921a8a38"
+    },
+    {
+     "name": "fab_C_Pol.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_C_Pol.ctrllib",
+     "size": 15676,
+     "sha256": "00c37e10f69377fc76d211b8a438863550dce916c14bae7b8993b13a11098dd0"
+    },
+    {
+     "name": "fab_C_Pol.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_C_Pol.ctrlmodels",
+     "size": 187821,
+     "sha256": "2f49c1c94571588e17bd93236d7e6fcfda485e75d8cfba78300a94a6a3e05b0c"
+    },
+    {
+     "name": "fab_D.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_D.ctrllib",
+     "size": 80246,
+     "sha256": "b957e58c1cda31532c9d76d1b0f4285e808e54002dfaee96c006c6dd97e74047"
+    },
+    {
+     "name": "fab_D.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_D.ctrlmodels",
+     "size": 79479,
+     "sha256": "9bfb58931b7afa26c3778e775d44aef3d51dae4d5c6cb1da69c2730a6e0b3027"
+    },
+    {
+     "name": "fab_EMech.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_EMech.ctrllib",
+     "size": 4409,
+     "sha256": "8023a175c90adf29b220d473d0300945658d7131a283a059e55eff62170ae580"
+    },
+    {
+     "name": "fab_EMech.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_EMech.ctrlmodels",
+     "size": 8487,
+     "sha256": "6e4c093aa27b5c7a42d8c0658f768826dc99d8824d1c0d87504aa4ae1781e48a"
+    },
+    {
+     "name": "fab_ENCLOSURE.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ENCLOSURE.ctrllib",
+     "size": 87407,
+     "sha256": "fffbb8e9ef2b61d039f87179d388abad31ab0354d822a8ceb3a30410cd670b0f"
+    },
+    {
+     "name": "fab_ENCLOSURE.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ENCLOSURE.ctrlmodels",
+     "size": 4592744,
+     "sha256": "28b3360bbe79f963d2ddc9351313c200c235d18ddfd34c8797fbcadf0792201a"
+    },
+    {
+     "name": "fab_ESP.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ESP.ctrllib",
+     "size": 443880,
+     "sha256": "9bd99489edd1fe7988afab1a565c43ef67e1de04e46848037dad90af83123215"
+    },
+    {
+     "name": "fab_ESP.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ESP.ctrlmodels",
+     "size": 10560180,
+     "sha256": "89be9bba20d1e60d657de0d96a06b4876acca40bacc38c2de5a416fe485101e7"
+    },
+    {
+     "name": "fab_F.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_F.ctrllib",
+     "size": 2684,
+     "sha256": "56a8e6f24aff7ad5fc21a1d3f329812d993f46c41610b51c45098ea853b7d7d9"
+    },
+    {
+     "name": "fab_F.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_F.ctrlmodels",
+     "size": 25489,
+     "sha256": "ce8ee4c6ddb0bddde6412069ed46d215f1d6d5894bfcacf9f95a0711d99c78d6"
+    },
+    {
+     "name": "fab_IC.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_IC.ctrllib",
+     "size": 15515,
+     "sha256": "18b02a00f852878bbb984e7d21aefbc77a582ae0170cd36c958935a4458f5a80"
+    },
+    {
+     "name": "fab_IC.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_IC.ctrlmodels",
+     "size": 90650,
+     "sha256": "50a5461ac29cc9ca4c51dfdb543fa95a2af1ad77eeb41fc657ebab3504ca0ed6"
+    },
+    {
+     "name": "fab_L.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_L.ctrllib",
+     "size": 22234,
+     "sha256": "5ff51a498d1cb9980f7181f02381ef81de9caccb53cb0de9afdf7455a5160029"
+    },
+    {
+     "name": "fab_L.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_L.ctrlmodels",
+     "size": 441213,
+     "sha256": "abf161a3a4a107052bbe40d35623bbdefd041d0254c616ecddca4c1aca86bbea"
+    },
+    {
+     "name": "fab_PS.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_PS.ctrllib",
+     "size": 1938,
+     "sha256": "6ee1ea8c2a4fb160bd702839da1e1bc5ced57f2a33caf877023b3a9436251237"
+    },
+    {
+     "name": "fab_PS.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_PS.ctrlmodels",
+     "size": 35076,
+     "sha256": "fa9e2f990edcc0c91c6e344c90643fcb828b46ea697b8c9c13c740bd5ea2a7bb"
+    },
+    {
+     "name": "fab_R.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_R.ctrllib",
+     "size": 88685,
+     "sha256": "7ffe503a54a75db574d47e1f3724c738c1bfe6b2da3278058ce3541bb2b70299"
+    },
+    {
+     "name": "fab_R.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_R.ctrlmodels",
+     "size": 136063,
+     "sha256": "4fb75aad8cfba39ec2b01990282008204d5c4fa10029ce9c75485469d29db336"
+    },
+    {
+     "name": "fab_S.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_S.ctrllib",
+     "size": 20925,
+     "sha256": "5a64cacd5dba119388f00c76b7f88d95372e6af805baa299ce5f3a7eea0f014d"
+    },
+    {
+     "name": "fab_SSR.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SSR.ctrllib",
+     "size": 17531,
+     "sha256": "812e4d473ed1e0d11d0674a02acab53bbe250f8990cdb54b3e6f9c67061a30ee"
+    },
+    {
+     "name": "fab_SSR.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SSR.ctrlmodels",
+     "size": 27244,
+     "sha256": "cb49358ea4fef8160362468879854e43a7b5c9b67d5c256e6eee6fb14db10869"
+    },
+    {
+     "name": "fab_SUN.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SUN.ctrllib",
+     "size": 4749,
+     "sha256": "e7917fa0be034105f4bf2b9888247bc5435e741f9178575ab5aa47b119941246"
+    },
+    {
+     "name": "fab_SUN.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SUN.ctrlmodels",
+     "size": 3540,
+     "sha256": "c8f9284ecf32f6ebccd92f1179c34a1e873b959a82f766b837668528744c490a"
+    },
+    {
+     "name": "fab_SW.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SW.ctrllib",
+     "size": 7254,
+     "sha256": "3de6cedbff8f020e1018487e087ff0af7681038fbc114aa5111152a96236508f"
+    },
+    {
+     "name": "fab_SW.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SW.ctrlmodels",
+     "size": 115033,
+     "sha256": "fdd3ade1189fc94ebfd798a68081a397c7314f364696769758bb8280ec90d5c4"
+    },
+    {
+     "name": "fab_T.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_T.ctrllib",
+     "size": 31822,
+     "sha256": "fe47e9981335bbaab13d0d344f6b23f065d9d2bf4dbcdb8e3ed8425b12ea5c60"
+    },
+    {
+     "name": "fab_T.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_T.ctrlmodels",
+     "size": 47533,
+     "sha256": "8ee392d836a8693a59d7c1115dcacbe0d50e3de0c0548adb8ab8bd6735378b3a"
+    },
+    {
+     "name": "fab_U.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_U.ctrllib",
+     "size": 367963,
+     "sha256": "4a664f4da3bfbfca1f8a14419db74ae0403d05cfae177fe55125eaf5c65ea047"
+    },
+    {
+     "name": "fab_U.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_U.ctrlmodels",
+     "size": 1711670,
+     "sha256": "35cbb4f9ec717852ad0c4dcaae8db4cbb0d2d1859129181389b752e9a50fefe4"
+    },
+    {
+     "name": "fab_X.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_X.ctrllib",
+     "size": 8246,
+     "sha256": "07ac82e3e762d08580cd389bb3dfbe8100a5a6c696ad042ff7710504f73f00c2"
+    },
+    {
+     "name": "fab_X.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_X.ctrlmodels",
+     "size": 51398,
+     "sha256": "f837f18ca247ca62e37940370b70ee6c049a3fb2a4ab6ff90bce240114bbe057"
+    },
+    {
+     "name": "fab_hydraulics.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_hydraulics.ctrllib",
+     "size": 76927,
+     "sha256": "ca074162653669c7511af1e90df2265385e6f32524fc387e315e813879c9602c"
+    },
+    {
+     "name": "fab_zvt.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_zvt.ctrllib",
+     "size": 33900,
+     "sha256": "b9a00951c4bcb24dc1eca5f25baf44a4bf32d484bf2697de4d1cfd6c30908408"
+    },
+    {
+     "name": "fab_zvt.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_zvt.ctrlmodels",
+     "size": 6416748,
+     "sha256": "1cee426a77789f3732fed374ab2aa11f8a2a71caa4571b29cf4b0758ce95888c"
+    },
+    {
+     "name": "fabrika_lib.ctrllib",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fabrika_lib.ctrllib",
+     "size": 773913,
+     "sha256": "53f25e8103dfe5f0e0f406f3957fc3bc835da5abfef8526d18c0bba96860512a"
+    },
+    {
+     "name": "fabrika_lib.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fabrika_lib.ctrlmodels",
+     "size": 7743532,
+     "sha256": "cf8d74d0aaa899a00ceac0bdae8649a485830d7827317722bff1abbb7a0a873c"
+    }
+   ]
+  },
+  {
    "id": "Wurth_Passives",
    "title": "Würth Elektronik - capacitors and other passives",
    "description": "Capacitors, resistors, varistors and crystals with 3D models",

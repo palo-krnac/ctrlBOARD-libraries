@@ -1,0 +1,11 @@
+fabrika - a library of symbols, footprints and 3D models for ctrlBOARD
+Copyright (c) Pavol Krnáč
+
+Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt the library for any purpose, also commercially, as long as you give
+credit to its author and say whether you changed it.
+
+Source: https://github.com/palo-krnac/kicad-library (converted with ctrlBOARD).
+Names of parts and of their makers are used only to say which part a footprint or a model is for.
